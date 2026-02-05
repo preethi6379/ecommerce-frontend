@@ -1,0 +1,112 @@
+/* App-specific styles */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Order Confirmation */
+.order-confirmation {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+  width: 90%;
+  max-width: 600px;
+}
+
+.confirmation-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background-color: white;
+  border: 2px solid var(--color-success);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  position: relative;
+}
+
+.confirmation-icon {
+  flex-shrink: 0;
+}
+
+.confirmation-text h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: var(--color-success);
+}
+
+.confirmation-text p {
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  margin-bottom: 0.25rem;
+}
+
+.confirmation-note {
+  font-size: 0.875rem;
+  color: var(--color-text-light);
+  font-style: italic;
+}
+
+.close-confirmation {
+  position: absolute;
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--color-text-light);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-base);
+}
+
+.close-confirmation:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--color-text);
+}
+
+/* Personalized Greeting */
+.personalized-greeting {
+  padding: var(--spacing-md) 0;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(201, 169, 97, 0.05) 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.personalized-greeting p {
+  text-align: center;
+  font-size: 1rem;
+  color: var(--color-text);
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .order-confirmation {
+    top: 70px;
+  }
+
+  .confirmation-content {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--spacing-md);
+  }
+
+  .confirmation-text h2 {
+    font-size: 1.125rem;
+  }
+
+  .confirmation-text p {
+    font-size: 0.875rem;
+  }
+}
